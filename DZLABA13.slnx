@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Array/Array.vcxproj" Id="2f9f6a3c-f736-4e38-9b7a-a3ad1608ee95" />
+  <Project Path="Average/Average.vcxproj" Id="f058735d-2757-4a08-9aad-9e120cbc60fb" />
+  <Project Path="Neighbors/Neighbors.vcxproj" Id="37f03d3a-8b25-40aa-b9e4-aea0f32c896e" />
+  <Project Path="Winter/Winter.vcxproj" Id="90867e33-c3dc-46af-a85b-2d45642453d2" />
+</Solution>
